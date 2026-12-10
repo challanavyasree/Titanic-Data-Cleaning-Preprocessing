@@ -1,0 +1,13 @@
+Titanic preprocessing summary
+--------------------------------
+Original rows: 891
+Rows after preprocessing: 775
+Rows removed by Fare IQR filtering: 116
+Missing Age values filled with median.
+Missing Embarked values filled with mode.
+Cabin dropped because it contained many missing values.
+PassengerId, Name and Ticket dropped for this basic model-ready dataset.
+Sex label encoded: male=0, female=1.
+Embarked one-hot encoded.
+Features scaled using Min-Max scaling; Survived target was not scaled.
+Remaining missing values: 0
